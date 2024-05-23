@@ -1,17 +1,13 @@
 |   | UC - 01 |
 | ------------- | ------------- |
-| Ator:  | Usuário |
-| Caso de Uso:  | Realizar Compra|
-| Descrição: | O Usuário consegue realizar uma compra no site. |
-| Pré-Condições: | O Usuário precisa possuir um cadastro no site.|
-| Pós-Condições: | O Usuário terá seu pedido feito com sucesso.|
+| Ator:  | Proprietário da Loja|
+| Caso de Uso:  |Visualizar extrato de venda|
+| Descrição: | O Proprietário da Loja visualiza o extrato de todas suas vendas. |
+| Pré-Condições: | O Proprietário da Loja da Loja precisa ter um produto vendido |
+| Pós-Condições: | O Proprietário da Loja poderá ver seu histórico de vendas.|
 
 ## Fluxo Principal
-| Usuário| Sistema |
+| Proprietário da Loja| Sistema |
 | ------------- | ------------- |
-| 1 - O Usuário requisita fazer um pedido  | 2 - O sistema mostra a variedade dos pedidos para o Usuário. |
-| 3 - O Usuário seleciona um produto.| 4 - O sistema mostra os detalhes do produto. |
-| 5 - O Usuário seleciona adicionar ao carrinho.| 6 - O sistema requeri a quantidade. |
-| 5 - O Usuário seleciona a quantidade.  | 6 - O sistema coloca o produto no carrinho. |
-| 7 - O Usuário seleciona comprar o produto.  | 8 - O sistema confirma o pagamento. |
-
+| 1 - O Proprietário da Loja requisita ver extrato de vende  | 2 - O sistema mostra seu histórico de vendas |
+| 2 - O Proprietário da Loja seleciona uma venda  | 2 - O sistema mostra detalhes da venda |
