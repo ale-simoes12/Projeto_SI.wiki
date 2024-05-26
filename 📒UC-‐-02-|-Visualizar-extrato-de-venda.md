@@ -9,5 +9,5 @@
 ## Fluxo Principal
 | Proprietário da Loja| Sistema |
 | ------------- | ------------- |
-| 1 - O Proprietário da Loja requisita ver extrato de vende  | 2 - O sistema mostra seu histórico de vendas |
+| 1 - O Proprietário da Loja requisita ver extrato de venda  | 2 - O sistema mostra seu histórico de vendas |
 | 2 - O Proprietário da Loja seleciona uma venda  | 2 - O sistema mostra detalhes da venda |
