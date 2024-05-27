@@ -3,7 +3,7 @@
 | Ator:  | Proprietário da Loja|
 | Caso de Uso:  |Visualizar extrato de venda|
 | Descrição: | O Proprietário da Loja visualiza o extrato de todas suas vendas. |
-| Pré-Condições: | O Proprietário da Loja da Loja precisa ter um produto vendido |
+| Pré-Condições: | O Proprietário da Loja precisa ter um produto vendido |
 | Pós-Condições: | O Proprietário da Loja poderá ver seu histórico de vendas.|
 
 ## Fluxo Principal
