@@ -13,5 +13,5 @@
 | 3 - O Usuário seleciona um produto.| 4 - O sistema mostra os detalhes do produto. |
 | 5 - O Usuário seleciona adicionar ao carrinho.| 6 - O sistema requeri a quantidade. |
 | 5 - O Usuário seleciona a quantidade.  | 6 - O sistema coloca o produto no carrinho. |
-| 7 - O Usuário seleciona comprar o produto.  | 8 - O sistema confirma o pagamento. |
+| 7 - O Usuário seleciona comprar o carrinho.  | 8 - O sistema confirma o pagamento. |
 
